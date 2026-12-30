@@ -18,6 +18,25 @@ There is nothing to install; the program changes nothing in the system and write
 nothing to the registry. Everything it owns lives beside it, in the `EncData` folder.
 To remove it, delete the folder.
 
+### Linux
+
+Open a terminal, paste the line and press Enter.
+
+**Ubuntu, Debian, Mint.** The line updates the package list, installs `curl`, and then the Encyclopedia:
+
+```
+sudo apt update; sudo apt install -y curl && curl -fsSL https://bannercodex.com/linux/install.sh | bash
+```
+
+**SteamOS, Arch, CachyOS and others.** These usually have `curl` already:
+
+```
+curl -fsSL https://bannercodex.com/linux/install.sh | bash
+```
+
+The app installs into your home folder and its icon appears in the applications menu. On first start it offers
+to download the database. To remove it: `~/.local/bin/rickencyclopedia --uninstall`.
+
 ## What is in it
 
 **Search across twelve thousand mods**, filtered by game branch, category, language and
