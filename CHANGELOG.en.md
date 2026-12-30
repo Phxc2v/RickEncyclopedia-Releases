@@ -8,6 +8,185 @@
 
 ## Unpublished
 
+## 1.3.2.1 — 30.12.2026
+
+### The Encyclopedia now runs on Linux
+
+The app works on Linux, including SteamOS (Steam Deck). It looks and works the same as on Windows.
+It installs into your home folder, needs no administrator password and keeps itself up to date.
+
+### Updates without hidden windows
+
+* The app now updates itself right in its own window: you can see what is being downloaded and installed.
+  Before, a separate hidden script put the files in place, and some antivirus programs complained about it.
+* If a file cannot be replaced, the app puts everything back as it was.
+* The Encyclopedia no longer updates a launcher that sits in the same folder. Before, it could install the regular
+  version of the launcher over a beta. The launcher updates itself.
+* The line under the progress bar is no longer cut off after the update window has been moved.
+* The first database download now shows its real size, about 450 MB.
+* The "Game API" section now has its own database, about 120 MB. It is downloaded only if you open the section and
+  press "Download the API database". If you do not need the section, you do not download it.
+* The "Game API" section has more descriptions. When a function overrides a parent one and has no description of its own,
+  the card shows the parent's description and says whose it is. About 10 thousand such cards used to be empty.
+* Lists in "Game API" show only what has a description. The "No description" button under the search shows the rest:
+  those rows are dimmed and labelled, and the card explains why there is no description. Mods hardly use these functions.
+* The Game API section no longer lags. Opening it used to freeze the window for more than two seconds, and “Changes by
+  version” froze on every click. Data is now read in the background while the window keeps responding.
+* In Settings, the “Text size” and “Game version at startup” boxes show your choice again instead of internal text.
+* Before you download the API database, the section explains what it is and who needs it. Settings now has a checkbox that
+  shows whether the database is installed on this computer and lets you download or delete it. Without it, updates skip this database.
+* The Game API section now has a full guide: how to search, what a card tells you, where ready-made code goes and how to
+  check a mod before a new game version. Open it with “How to use it” at the top of the section or with F1; it is available in all six languages.
+* "Game API" in the left list no longer shows a zero: it shows the number of game classes and other types. Until the API database is
+  downloaded, there is no number.
+* Classes in "Game API" now show their constructors. They used to get lost and could not be found.
+
+### The catalogue is faster
+
+* Sections, game version and search switch several times faster: the full mod list now changes in about 0.2 seconds
+  instead of 0.7.
+* Scrolling no longer stutters while new cards and covers are loading.
+* The mod card opens a little faster, and the “Conflicts” tab no longer freezes on large mods: the first rows appear at once and
+  the rest are added as you scroll.
+
+### The "Cheats and console commands" section is easier to use
+
+* The window has been redesigned: command groups are on the left, the search box is full width, and several times more
+  commands fit on the screen.
+* Hotkeys are drawn as keys and listed in order.
+* Search covers all tabs at once: each tab shows how many matches it has.
+* "How to enable cheats" is three short steps, opened with a button at the top.
+
+### Mod card
+
+* The history of our own projects is complete again: the launcher up to 2.5.0, every encyclopedia release, Voices of Calradia.
+* A mod's history no longer contains entries of another mod. The Russian translation of The Old Realms carried the history of
+  "Career Uniques", and 74 cards had this problem. The entries went back to their mods, and update dates are fixed.
+* The block about what happened to a mod no longer sits empty on mods we have nothing to say about.
+* Game versions a mod works on no longer carry a warning that it will crash.
+* Wrong "does not work" marks are fixed: if the newest version of a mod works on your game, the card now says so.
+  This changed 260 marks, including BetterSmithing, Troop Designer and Persistent Empires.
+* For Diplomacy, Hot Butter, RTS Camera and several dozen other mods, "Where to download" no longer lists someone
+  else's translation as if it were the mod itself.
+
+### A full check of the app and the encyclopedia
+
+We went through the whole app and the way the encyclopedia is built, and fixed the mistakes we found.
+
+* In French, a mod's description is now shown in French. The translation was already there, but the card
+  opened in English.
+* A collection is no longer marked as working on a game version if one of its required mods does not work
+  there. Optional mods do not affect the mark.
+* Mods that share a page with other mods now have their change history: before, only one of them got it.
+* The version bar in the mod window no longer disappears when you change the language or the theme.
+* A downloaded update that could not be installed right away is installed at the next start. Before, the
+  app deleted it and downloaded it again.
+* Search in "Game API" no longer freezes the window, and it finds words in upper and lower case alike.
+* In "Game API", the arrow keys and Enter no longer open mod cards you cannot see.
+* The game version found on your computer is filled in by itself again. Before, after a language change the
+  app thought you had picked the version yourself.
+* The counters on the left no longer stay outdated if you change the sort order right after a filter.
+* In favourites, sorting by demand now counts Steam too, and an unfinished note is saved when you close the
+  window.
+* The waiting cursor no longer gets stuck when you open two cards in a row.
+
+### Cheats and console commands
+
+The menu has a new "Cheats and console commands" section; the "About the game" window links
+to it too. Behind the button at the top: how to turn on cheat mode — one line in the game's settings file. Below:
+every cheat hotkey and every console command. Pick your game version above the list, and you
+only see what that version really has. The lists you find online were written for old versions,
+and half of their commands stopped working long ago. Ours are taken from the game itself, for
+each version separately. Every command has a plain-words note on what it does and what to
+type after it. Search looks through names and descriptions in any of the app's languages. A button copies a command so you can paste it into the console
+instead of retyping it.
+Everything is sorted into sections: hero and skills, party and prisoners, gold and items, clan and
+kingdom, war and diplomacy, settlements, map, battle, ships and more. Click a section on the left
+to see only it; “All” shows the whole list with section headings.
+
+A separate tab lists cheats that need no console: in cheat mode the party screen offers any
+troops, the inventory offers any items, and Ctrl + click on the map moves your party. It also
+says plainly that cheats switched on in a campaign disable achievements in it for good, and that
+Ctrl + Alt + T from old lists doesn't work in the regular game. If a command isn't found in the
+chosen version, the window tells you which versions have it.
+
+### The War Sails expansion is no longer confused with a mod
+
+When an author wrote that a mod needs the War Sails expansion, the encyclopedia could show the
+"War Sails Tweaks" mod instead, sometimes even as required. This affected 76 mods. The
+requirements now list the expansion itself, and nobody is told to install an unrelated mod.
+
+### Game version 1.5.7 is no longer a beta
+
+Version 1.5.7 is out for everyone, and the "About the game" window now lists it first. Before,
+the 1.5 branch was missing from that list entirely: Steam does not label the main version with a
+number, so the encyclopedia skipped it. The number is now taken from the game itself.
+
+### For modders: the game API
+
+The left panel now has a “For modders → Game API” section: a reference to the game's code for people
+who make mods. It covers every version from 1.2.10 to 1.5.7.
+
+* Every method, property and field is written the way you write it in code — `public static Hero MainHero { get; }`,
+  with parameter names and default values. The declarations are taken straight from the game files,
+  so they are exact. Type names in them are links: a click opens that type.
+* The card has ready-made code you can copy with one button: how to call it, a Harmony patch (with
+  `__instance`, `__result` and the right overload), how to override the method in your own class, and
+  how to reach closed members through AccessTools.
+* You can see how many mods call each method and which mods patch it with Harmony (prefix, postfix,
+  transpiler). When several mods change the same method, the card warns about a possible conflict.
+  Mods with open source come first, with a link straight to their code.
+* Closed methods and fields are there too: a mod can't call them, but they are exactly what gets
+  patched most often. Turn them on with the “Closed (for Harmony)” button.
+* For every game version you can see what broke mods (removed while mods call it), what changed its
+  parameters, what was removed, what was added and what became closed.
+* A type shows its parents and derived types, moves between namespaces, and obsolete members are marked.
+* Search understands `Hero.Gold` (a member of a specific type) and several words at once. Above the
+  list you can pick a game version to keep only what exists in it. The ◀ ▶ buttons go back to earlier cards.
+
+### Game functions explained in plain words — in every language
+
+Functions that mods use now have a description in their card: what the function does, what its
+parameters mean, what it returns, when the game calls it, what it changes, how a mod can change
+it and what to watch out for. Every description was checked against the game's own code, and
+the encyclopedia contains no unchecked ones. Search also looks inside descriptions, in the
+program's language: "limits" or "prisoners" finds everything related, even when the function
+name has no such word.
+
+Types now have detailed descriptions too: what the type is, where to get a ready object, whether to
+subclass or patch it, and what is easy to get wrong.
+
+A new "All APIs of a version" block above the list: click 1.5.7, 1.4.8, 1.3.15 or 1.2.10 to see
+everything that version of the game has. The card is wider and its text larger. Screen code that
+the game regenerates with every build of its own no longer counts as changes between versions.
+It produced tens of thousands of phantom "changes", although mods barely touch it.
+
+### Language and skin right in the window title
+
+Two small switches next to the support button change the language and the skin, with no trip to
+the settings.
+
+### After an update — what is new
+
+The first time the encyclopedia opens after an update, it shows "What's new" by itself. At the top
+there is a big block about the new sections, "Cheats and console commands" and "Game API", each
+with an "Open" button.
+
+### Collections: only the ones that will actually work
+
+The collections window now shows only collections confirmed to work on your game version. We
+check every item against the mod files: everything is identified and everything works on that
+branch. If a collection is missing mods — say, Harmony or MCM, which can't be put into a
+Workshop collection — they're listed separately under "This collection also needs mods". Click
+a name to open the mod card with download links. The other collections are still there: tick
+"show those that failed the check" to see them.
+
+Nexus Mods collections — the ones installed through Vortex — are now included. Vortex doesn't
+install the latest version of a mod but the exact file the collection author pinned, so that's
+the file we check. Each item shows which file is pinned. Helpers like BLSE and Unblock DLLs are
+marked as tools: they aren't game mods and don't affect the check.
+
+
 ## 1.0.3.23 — 09.10.2026
 
 ### Only new mods, in one click
